@@ -1,6 +1,6 @@
 cask "mini-diarium" do
-  version "0.10.1"
-  sha256 "52b2e94d508a994801081722c0671d621de515e2d269f93d78817c61666e5a68"
+  version "0.11.0"
+  sha256 "343ba8452eb3b23e82592c9c87805b287cc00cef31192eedf90db9c79b7cd312"
 
   url "https://github.com/fjrevoredo/mini-diarium/releases/download/v#{version}/Mini-Diarium-#{version}-macos.dmg",
       verified: "github.com/fjrevoredo/mini-diarium/"
